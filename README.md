@@ -66,10 +66,3 @@ A multi-threaded exchange where trader threads trade on shared order books, plus
 | **Data** | PostgreSQL, PostGIS, TimescaleDB, SQLite, Supabase |
 | **DevOps & cloud** | Docker, GitHub Actions, Azure, AWS, Vercel, Caddy, Linux |
 | **Testing** | pytest, JUnit 5, end-to-end API checks |
-
----
-
-## GitHub stats
-
-![Alexandru's GitHub stats](https://github-readme-stats.vercel.app/api?username=AlexandruCL&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlexandruCL&layout=compact&hide_border=true)
